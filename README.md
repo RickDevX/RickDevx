@@ -1,3 +1,10 @@
+
+
+
+
+<img width="1375" height="768" alt="Gemini_Generated_Image_6m0nxb6m0nxb6m0n" src="https://github.com/user-attachments/assets/2f4f0823-edfe-4044-a6d6-a918e7ea0970" />
+
+
 # Hi there, I'm Rick 👋
 
 ### 🚀 Building digital projects with practical focus, business vision, and innovation.
